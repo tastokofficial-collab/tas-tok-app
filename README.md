@@ -1,12 +1,8 @@
 # TAS Tok
 
-TAS Tok is a social and short-video app project focused on short-form video sharing, voice effects, live and text modes, inbox messaging, and protected admin controls.
+Download **TAS Tok** from the official link below:
 
-## Overview
-* App Name: TAS Tok
-* Core Experience: Short videos, social interaction, and clean navigation
-* Audio & Modes: 5 voice effect categories along with live and text modes
-* Management: Inbox messaging and protected admin controls
+[Download TAS Tok](https://YOUR-DOWNLOAD-LINK-HERE)
 
-## Notice
-No application build files or source files are stored in this repository. This page only provides general information about TAS Tok.
+Direct link: https://YOUR-DOWNLOAD-LINK-HERE
+https://f945c5da7c7f4ecb9d25f854e6411c59-share.flutterflow.cloud/s/f945c5da7c7f4ecb9d25f854e6411c59/?key=6ZdK085z1RCn687mCYtt2aGKz7xnVST9lTt273xkyFE
